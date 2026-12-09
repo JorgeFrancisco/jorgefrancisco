@@ -58,8 +58,8 @@ Background técnico híbrido: Computação + Eletrônica, com domínio de instru
 
 ## 📊 GitHub Stats
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jorgefrancisco&layout=compact&theme=github_dark&langs_count=8)
+![Top Langs](./profile/top-langs.svg)
 
-![Repos e Commits](https://github-readme-stats.vercel.app/api?username=jorgefrancisco&show_icons=true&theme=github_dark&count_private=true&hide=issues)
+![Repos e Commits](./profile/stats.svg)
 
 ![Visitantes](https://komarev.com/ghpvc/?username=jorgefrancisco&color=blue)
