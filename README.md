@@ -12,7 +12,7 @@ Transformar sistemas complexos em soluções eficientes, escaláveis e sustentá
 
 🔧 Habilidades Técnicas
 
-Backend: Java (8–21), Spring (Boot/Cloud), C#, .NET Core, C/C++, Python
+Backend: Java (8 a 25), Spring (Boot/Cloud), C#, .NET Core, C/C++, Python
 
 Frontend: Angular, HTML, JavaScript
 
@@ -34,6 +34,8 @@ Migração: Flyway, etc
 
 Batch: Spring Batch com Spring Integration
 
+Qualidade: JUnit 5, Mockito, Testcontainers, JaCoCo, PIT (mutation testing), SonarQube, SpotBugs + Find Security Bugs
+
 🧠 Diferenciais
 
 Experiência como líder técnico e arquiteto de software em empresas como Unimed, Fiserv, Tribunal de Justiça do RJ, Stone Pagamentos e PUC-Rio
@@ -42,7 +44,17 @@ Projetos robustos com paralelismo e alto desempenho, incluindo supercomputadores
 
 Background técnico híbrido: Computação + Eletrônica, com domínio de instrumentação, sensores e protocolos de comunicação
 
-📍 Atualmente atuando como Analista de Sitemas Sênior, e Arquiteto de Software, com foco em melhorias do legado, criação de microserviços, arquitetura em nuvem (AWS - Openshift, Azure - Openshift/Function), pipelines CI/CD e Kubernetes.
+📍 Atualmente atuando como Analista de Sistemas Sênior e Arquiteto de Software, com foco em melhorias do legado, criação de microserviços, arquitetura em nuvem (AWS - Openshift, Azure - Openshift/Function), pipelines CI/CD e Kubernetes.
+
+## 🚀 Projetos em destaque
+
+- [Nimbus File Manager](https://github.com/JorgeFrancisco/Nimbus-File-Manager): Java 25, Spring Boot, PostgreSQL e Foreign Function & Memory API. 2.632 testes, 98% de cobertura e 84% de mutation score (PIT), com SonarQube e SpotBugs.
+- [API de Assinaturas](https://github.com/JorgeFrancisco/DESAFIO-Api-Assinaturas): renovação automática com lock, retentativas de pagamento e histórico de preços. Java 17, Spring Boot e Docker.
+- [Kafka + Avro](https://github.com/JorgeFrancisco/Exemplo-Kafka-Avro-Producer) ([consumer](https://github.com/JorgeFrancisco/Exemplo-Kafka-Avro-Consumer)): mensageria com Schema Registry.
+- [Spring Cloud Config](https://github.com/JorgeFrancisco/Exemplo-Cloud-Config-Server): configuração centralizada com criptografia de propriedades por certificado.
+- [ESP32](https://github.com/JorgeFrancisco/ESP32): firmwares Zigbee e Matter over Thread para relés.
+
+📩 Disponível para projetos remotos como PJ, contrato ou freela.
 
 ## 📊 GitHub Stats
 
